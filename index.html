@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Azhar Portfolio</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Font: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        background: #f4f4f4;
+        color: #21212b;
+        font-family: "Poppins", sans-serif;
+      }
+
+      .card {
+        background: #ffffff;
+        border: 1px solid #e2e2e2;
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.05);
+      }
+
+      .btn-dark {
+        background: #21212b;
+        color: #f4f4f4;
+      }
+
+      .btn-dark:hover {
+        background: #000000;
+      }
+
+      .btn-outline {
+        border: 1px solid #21212b;
+        color: #21212b;
+      }
+
+      .btn-outline:hover {
+        background: #21212b;
+        color: #f4f4f4;
+      }
+    </style>
+  </head>
+
+  <body class="overflow-x-hidden">
+    <!-- NAVBAR -->
+    <nav
+      class="fixed top-0 left-0 w-full z-50 bg-[#f4f4f4]/90 backdrop-blur-md border-b border-black/5"
+    >
+      <div
+        class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between"
+      >
+        <h1 class="text-xl font-extrabold tracking-wide">AZHAR.</h1>
+
+        <div class="hidden md:flex gap-8 text-sm font-medium">
+          <a href="#about" class="hover:opacity-60 transition">About</a>
+          <a href="#project" class="hover:opacity-60 transition">Projects</a>
+          <a href="#skill" class="hover:opacity-60 transition">Skills</a>
+          <a href="#contact" class="hover:opacity-60 transition">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="min-h-screen flex items-center justify-center px-6 pt-20">
+      <div class="max-w-5xl mx-auto text-center">
+        <p class="uppercase tracking-[0.35em] text-sm text-[#21212B]/60 mb-6">
+          Web Developer • UI Designer • LMS Developer
+        </p>
+
+        <h1 class="text-5xl md:text-7xl font-black leading-tight mb-6">
+          Halo Saya <br />
+          Azhar Maulana <br />
+          Dzakki Rizqullah
+        </h1>
+
+        <p
+          class="max-w-2xl mx-auto text-[#21212B]/70 text-lg leading-relaxed mb-10"
+        >
+          Saya fokus pada pengembangan website modern, desain antarmuka, dan
+          pengembangan LMS Moodle untuk kebutuhan pembelajaran digital.
+        </p>
+
+        <div class="flex flex-wrap gap-4 justify-center">
+          <a
+            href="#project"
+            class="btn-dark px-7 py-3 rounded-full font-semibold hover:scale-105 transition"
+          >
+            Explore Project
+          </a>
+
+          <a
+            href="#contact"
+            class="btn-outline px-7 py-3 rounded-full font-semibold transition"
+          >
+            Contact Me
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-28 px-6">
+      <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <p class="text-sm uppercase tracking-[0.35em] text-[#21212B]/50 mb-4">
+            About Me
+          </p>
+
+          <h2 class="text-4xl md:text-5xl font-extrabold mb-6 leading-tight">
+            Creating clean and modern digital experiences.
+          </h2>
+
+          <p class="text-[#21212B]/75 leading-relaxed mb-6">
+            Saya memiliki minat dalam pengembangan website modern, pengembangan
+            LMS Moodle, serta branding kreatif dengan tampilan minimalis.
+          </p>
+
+          <p class="text-[#21212B]/65 leading-relaxed">
+            Fokus saya adalah membuat tampilan yang clean, responsive, dan
+            nyaman digunakan pada berbagai device.
+          </p>
+        </div>
+
+        <div class="card rounded-[32px] p-8">
+          <div class="grid grid-cols-2 gap-6">
+            <div>
+              <h3 class="text-4xl font-extrabold mb-2">
+                <span class="counter" data-target="3">0</span>+
+              </h3>
+              <p class="text-[#21212B]/60">Years Learning</p>
+            </div>
+
+            <div>
+              <h3 class="text-4xl font-extrabold mb-2">
+                <span class="counter" data-target="10">0</span>+
+              </h3>
+              <p class="text-[#21212B]/60">Projects</p>
+            </div>
+
+            <div>
+              <h3 class="text-4xl font-extrabold mb-2">HTML</h3>
+              <p class="text-[#21212B]/60">Frontend</p>
+            </div>
+
+            <div>
+              <h3 class="text-4xl font-extrabold mb-2">Moodle</h3>
+              <p class="text-[#21212B]/60">LMS Dev</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT -->
+    <section id="project" class="py-28 px-6 bg-[#ececec]">
+      <div class="max-w-6xl mx-auto">
+        <div class="mb-16">
+          <p class="text-sm uppercase tracking-[0.35em] text-[#21212B]/50 mb-4">
+            Portfolio and Work Experience
+          </p>
+
+          <h2 class="text-4xl md:text-5xl font-extrabold">Selected Projects</h2>
+        </div>
+
+        <!-- MOODLE FEATURED PROJECT -->
+        <div class="card rounded-[36px] overflow-hidden mb-10">
+          <div class="relative overflow-hidden bg-[#21212B]">
+            <!-- GANTI src INI DENGAN SCREENSHOT MOODLE KAMU -->
+            <img
+              src="images/4.png"
+              alt="Screenshot Moodle LMS"
+              class="w-full h-[300px] md:h-[520px] object-cover hover:scale-105 transition duration-700"
+            />
+          </div>
+
+          <div class="p-8 md:p-10">
+            <div class="flex flex-wrap items-center gap-3 mb-5">
+              <span
+                class="px-4 py-1 rounded-full text-xs bg-[#21212B] text-[#f4f4f4] font-semibold"
+              >
+                Featured
+              </span>
+
+              <span class="text-sm text-[#21212B]/60"> LMS Development </span>
+            </div>
+
+            <h3 class="text-3xl md:text-4xl font-extrabold mb-4">
+              Moodle LMS Platform
+            </h3>
+
+            <p class="text-[#21212B]/70 leading-relaxed mb-8 max-w-3xl">
+              Pengembangan LMS berbasis Moodle dengan tampilan modern, sistem
+              leaderboard, course interaktif, early warning system, serta custom
+              UI untuk kebutuhan pembelajaran digital.
+            </p>
+
+            <!-- MINI FEATURE CARD -->
+            <div class="grid md:grid-cols-4 gap-4 mb-8">
+              <div class="bg-[#f4f4f4] border border-[#e2e2e2] rounded-2xl p-5">
+                <h4 class="font-bold mb-1">Leaderboard</h4>
+                <p class="text-sm text-[#21212B]/60">Gamifikasi siswa</p>
+              </div>
+
+              <div class="bg-[#f4f4f4] border border-[#e2e2e2] rounded-2xl p-5">
+                <h4 class="font-bold mb-1">Early Warning</h4>
+                <p class="text-sm text-[#21212B]/60">Monitoring aktivitas</p>
+              </div>
+
+              <div class="bg-[#f4f4f4] border border-[#e2e2e2] rounded-2xl p-5">
+                <h4 class="font-bold mb-1">Course Page</h4>
+                <p class="text-sm text-[#21212B]/60">Materi interaktif</p>
+              </div>
+
+              <div class="bg-[#f4f4f4] border border-[#e2e2e2] rounded-2xl p-5">
+                <h4 class="font-bold mb-1">Responsive UI</h4>
+                <p class="text-sm text-[#21212B]/60">Mobile friendly</p>
+              </div>
+            </div>
+
+            <!-- TECH STACK -->
+            <div class="flex flex-wrap gap-3 mb-8">
+              <span
+                class="px-4 py-2 rounded-full bg-[#21212B] text-[#f4f4f4] text-sm"
+                >Moodle</span
+              >
+              <span
+                class="px-4 py-2 rounded-full bg-[#21212B] text-[#f4f4f4] text-sm"
+                >PHP</span
+              >
+              <span
+                class="px-4 py-2 rounded-full bg-[#21212B] text-[#f4f4f4] text-sm"
+                >MySQL</span
+              >
+              <span
+                class="px-4 py-2 rounded-full bg-[#21212B] text-[#f4f4f4] text-sm"
+                >Tailwind CSS</span
+              >
+            </div>
+
+            <!-- BUTTON -->
+            <div class="flex flex-wrap gap-4">
+              <a
+                href="project-moodle.html"
+                class="btn-dark px-6 py-3 rounded-full font-semibold"
+              >
+                View Case Study
+              </a>
+
+              <a
+                href="https://github.com/username/repository"
+                target="_blank"
+                class="btn-outline px-6 py-3 rounded-full font-semibold"
+              >
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- OTHER PROJECTS -->
+        <div class="grid md:grid-cols-2 gap-8">
+          <div
+            class="card rounded-[30px] overflow-hidden hover:-translate-y-2 transition duration-300"
+          >
+            <div
+              class="h-[260px] bg-[#21212B] flex items-center justify-center"
+            >
+              <h3 class="text-2xl font-bold text-[#f4f4f4]">CASHIER WEBSITE</h3>
+            </div>
+
+            <div class="p-8">
+              <h3 class="text-3xl font-extrabold mb-4">Cashier Website</h3>
+
+              <p class="text-[#21212B]/70 leading-relaxed mb-6">
+                Website kasir sederhana dengan desain modern monochrome dan
+                dashboard responsive.
+              </p>
+
+              <div class="flex flex-wrap gap-3">
+                <span
+                  class="px-4 py-2 rounded-full bg-[#21212B] text-[#f4f4f4] text-sm"
+                  >HTML</span
+                >
+                <span
+                  class="px-4 py-2 rounded-full bg-[#21212B] text-[#f4f4f4] text-sm"
+                  >CSS</span
+                >
+                <span
+                  class="px-4 py-2 rounded-full bg-[#21212B] text-[#f4f4f4] text-sm"
+                  >JavaScript</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="card rounded-[30px] overflow-hidden hover:-translate-y-2 transition duration-300"
+          >
+            <div
+              class="h-[260px] bg-[#21212B] flex items-center justify-center"
+            >
+              <h3 class="text-2xl font-bold text-[#f4f4f4]">
+                #example project
+              </h3>
+            </div>
+
+            <div class="p-8">
+              <h3 class="text-3xl font-extrabold mb-4">Lorem, ipsum dolor.</h3>
+
+              <p class="text-[#21212B]/70 leading-relaxed mb-6">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor
+                facilis voluptate consequatur, cumque neque quisquam.
+              </p>
+
+              <div class="flex flex-wrap gap-3">
+                <span
+                  class="px-4 py-2 rounded-full bg-[#21212B] text-[#f4f4f4] text-sm"
+                  >Branding</span
+                >
+                <span
+                  class="px-4 py-2 rounded-full bg-[#21212B] text-[#f4f4f4] text-sm"
+                  >Design</span
+                >
+                <span
+                  class="px-4 py-2 rounded-full bg-[#21212B] text-[#f4f4f4] text-sm"
+                  >Creative</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILL -->
+    <section id="skill" class="py-28 px-6">
+      <div class="max-w-6xl mx-auto">
+        <div class="mb-14">
+          <p class="text-sm uppercase tracking-[0.35em] text-[#21212B]/50 mb-4">
+            Skills
+          </p>
+          <h2 class="text-4xl md:text-5xl font-extrabold">Tech Stack</h2>
+        </div>
+
+        <div class="flex flex-wrap gap-4">
+          <div
+            class="px-6 py-3 rounded-full bg-[#21212B] text-[#f4f4f4] text-sm font-medium"
+          >
+            HTML
+          </div>
+          <div
+            class="px-6 py-3 rounded-full bg-[#21212B] text-[#f4f4f4] text-sm font-medium"
+          >
+            Tailwind CSS
+          </div>
+          <div
+            class="px-6 py-3 rounded-full bg-[#21212B] text-[#f4f4f4] text-sm font-medium"
+          >
+            JavaScript
+          </div>
+          <div
+            class="px-6 py-3 rounded-full bg-[#21212B] text-[#f4f4f4] text-sm font-medium"
+          >
+            GitHub
+          </div>
+          <div
+            class="px-6 py-3 rounded-full bg-[#21212B] text-[#f4f4f4] text-sm font-medium"
+          >
+            Moodle
+          </div>
+          <div
+            class="px-6 py-3 rounded-full bg-[#21212B] text-[#f4f4f4] text-sm font-medium"
+          >
+            UI Design
+          </div>
+        </div>
+
+        <div class="mb-14 mt-20">
+          <h2 class="text-4xl md:text-5xl font-extrabold">Other Skills</h2>
+        </div>
+
+        <div class="flex flex-wrap gap-4">
+          <div
+            class="px-6 py-3 rounded-full bg-[#21212B] text-[#f4f4f4] text-sm font-medium"
+          >
+            Barista
+          </div>
+          <div
+            class="px-6 py-3 rounded-full bg-[#21212B] text-[#f4f4f4] text-sm font-medium"
+          >
+            Hospitality
+          </div>
+          <div
+            class="px-6 py-3 rounded-full bg-[#21212B] text-[#f4f4f4] text-sm font-medium"
+          >
+            Multitasking
+          </div>
+          <div
+            class="px-6 py-3 rounded-full bg-[#21212B] text-[#f4f4f4] text-sm font-medium"
+          >
+            Teamwork
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-28 px-6 bg-[#ececec]">
+      <div class="max-w-4xl mx-auto text-center">
+        <p class="text-sm uppercase tracking-[0.35em] text-[#21212B]/50 mb-4">
+          Contact
+        </p>
+
+        <h2 class="text-4xl md:text-5xl font-extrabold mb-6">
+          Let’s Work Together
+        </h2>
+
+        <p class="text-[#21212B]/70 mb-10 text-lg">
+          Terbuka untuk project, kolaborasi, maupun pengembangan digital
+          kreatif.
+        </p>
+
+        <a
+          href="mailto:dzakkimaulana1218@gmail.com?subject=Project%20Inquiry&body=Halo%20Azhar,%20saya%20tertarik%20dengan%20portfolio%20Anda."
+          class="inline-block btn-dark px-8 py-4 rounded-full font-semibold hover:scale-105 transition"
+        >
+          Send Email
+        </a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer
+      class="border-t border-black/5 py-8 text-center text-[#21212B]/50 text-sm"
+    >
+      © 2026 Azhar Maulana Dzakki Rizqullah
+    </footer>
+
+    <script>
+      // Counter Animation
+      const counters = document.querySelectorAll(".counter");
+      const speed = 1000; // Adjust the speed of the counter
+
+      counters.forEach((counter) => {
+        const updateCount = () => {
+          const target = +counter.getAttribute("data-target");
+          const count = +counter.innerText;
+
+          const increment = target / speed;
+
+          if (count < target) {
+            counter.innerText = Math.ceil(count + increment);
+            setTimeout(updateCount, 20);
+          } else {
+            counter.innerText = target;
+          }
+        };
+
+        updateCount();
+      });
+    </script>
+  </body>
+</html>
